@@ -1,3 +1,5 @@
+[English](README.en.md) · **Español**
+
 <p align="center"><img src="assets/cabecera.svg" alt="Viajes de taxi por hora dibujados como edificios" width="100%"></p>
 
 # NYC Taxi: batch y streaming con Spark y Kafka

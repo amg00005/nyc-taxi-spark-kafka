@@ -10,7 +10,7 @@ Final project for Data Architecture (UAX). It processes New York Yellow Taxi tri
 
 ## What it does
 
-**Batch (`notebooks/taxis.ipynb`)**
+**Batch (`notebooks/taxis.en.ipynb`)**
 - Bronze: 3,475,226 trips, exactly as published.
 - Silver: 3,254,338 trips after removing nulls, duplicates and invalid fares or distances.
 - Gold: trips, distance and fare by hour, busiest pickup zones, tips by passenger count and average ticket by borough.
@@ -20,7 +20,7 @@ Final project for Data Architecture (UAX). It processes New York Yellow Taxi tri
 - `src/producer_taxi.py` sends simulated trips to the `taxi_trips` topic.
 - Spark Structured Streaming joins them with the zones and computes KPIs by borough in 10-second windows.
 
-The full report is in [`docs/memoria.pdf`](docs/memoria.pdf) (in Spanish).
+The full report is in [`docs/report.en.md`](docs/report.en.md).
 
 ## How to run it
 
@@ -32,7 +32,7 @@ You need Python 3.10 or later, Docker and Java 17. The notebooks look for Java w
    pip install -r requirements.txt
    ```
 2. Download `yellow_tripdata_2025-01.parquet` from the [NYC TLC website](https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page) into `data/raw/`.
-3. Run `notebooks/taxis.ipynb`.
+3. Run `notebooks/taxis.en.ipynb`.
 4. For streaming, start Kafka and the producer, then run `notebooks/streaming_taxi.ipynb`:
    ```bash
    docker compose up -d
